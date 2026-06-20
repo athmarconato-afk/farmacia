@@ -1,0 +1,89 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="400">
+  <defs>
+    <!-- Gradientes para profundidade -->
+    <linearGradient id="gradRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#DC2626;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#DC2626;stop-opacity:0.05" />
+    </linearGradient>
+    
+    <linearGradient id="gradTeal" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D9488;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#0D9488;stop-opacity:0.05" />
+    </linearGradient>
+    
+    <linearGradient id="gradSlate" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0F172A;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#0F172A;stop-opacity:0.02" />
+    </linearGradient>
+    
+    <radialGradient id="gradRadial" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Fundo transparente para light backgrounds -->
+  <rect width="400" height="400" fill="transparent"/>
+  
+  <!-- Camada base - Gradientes suaves -->
+  <rect width="400" height="400" fill="url(#gradSlate)"/>
+  
+  <!-- Círculos grandes - Fundo -->
+  <circle cx="50" cy="80" r="60" fill="url(#gradRed)" opacity="0.4"/>
+  <circle cx="350" cy="350" r="80" fill="url(#gradTeal)" opacity="0.3"/>
+  <circle cx="200" cy="200" r="100" fill="url(#gradSlate)" opacity="0.2"/>
+  
+  <!-- Hexágonos abstratos com contornos sutis -->
+  <!-- Hexágono 1 - Teal (canto superior direito) -->
+  <g transform="translate(320, 80)">
+    <polygon points="20,0 40,11.5 40,34.5 20,46 0,34.5 0,11.5" 
+      fill="none" stroke="#0D9488" stroke-width="1" opacity="0.2"/>
+    <polygon points="20,0 40,11.5 40,34.5 20,46 0,34.5 0,11.5" 
+      fill="url(#gradTeal)" opacity="0.15"/>
+  </g>
+  
+  <!-- Hexágono 2 - Red (canto inferior esquerdo) -->
+  <g transform="translate(60, 320)">
+    <polygon points="15,0 30,8.7 30,26 15,34.7 0,26 0,8.7" 
+      fill="none" stroke="#DC2626" stroke-width="1" opacity="0.2"/>
+    <polygon points="15,0 30,8.7 30,26 15,34.7 0,26 0,8.7" 
+      fill="url(#gradRed)" opacity="0.15"/>
+  </g>
+  
+  <!-- Linhas sutis - Criando movimento -->
+  <line x1="80" y1="0" x2="40" y2="100" stroke="#0D9488" stroke-width="0.5" opacity="0.1"/>
+  <line x1="200" y1="0" x2="200" y2="150" stroke="#DC2626" stroke-width="0.5" opacity="0.1"/>
+  <line x1="320" y1="50" x2="280" y2="180" stroke="#0F172A" stroke-width="0.5" opacity="0.08"/>
+  
+  <line x1="0" y1="200" x2="120" y2="200" stroke="#0D9488" stroke-width="0.5" opacity="0.1"/>
+  <line x1="300" y1="250" x2="400" y2="300" stroke="#DC2626" stroke-width="0.5" opacity="0.1"/>
+  <line x1="150" y1="300" x2="250" y2="380" stroke="#0F172A" stroke-width="0.5" opacity="0.08"/>
+  
+  <!-- Círculos médios com gradiente radial -->
+  <circle cx="100" cy="150" r="25" fill="url(#gradRadial)" opacity="0.6"/>
+  <circle cx="280" cy="240" r="30" fill="url(#gradRadial)" opacity="0.5"/>
+  <circle cx="120" cy="320" r="20" fill="url(#gradRadial)" opacity="0.4"/>
+  
+  <!-- Pontos pequenos distribuídos -->
+  <circle cx="50" cy="200" r="2" fill="#DC2626" opacity="0.15"/>
+  <circle cx="150" cy="100" r="2" fill="#0D9488" opacity="0.15"/>
+  <circle cx="300" cy="150" r="1.5" fill="#0F172A" opacity="0.12"/>
+  <circle cx="350" cy="250" r="2" fill="#DC2626" opacity="0.12"/>
+  <circle cx="200" cy="50" r="1.5" fill="#0D9488" opacity="0.1"/>
+  <circle cx="80" cy="280" r="2" fill="#0F172A" opacity="0.1"/>
+  <circle cx="320" cy="320" r="1.5" fill="#DC2626" opacity="0.15"/>
+  <circle cx="240" cy="180" r="2" fill="#0D9488" opacity="0.12"/>
+  
+  <!-- Triângulos abstratos - Muito sutis -->
+  <polygon points="30,40 60,30 50,70" fill="#0D9488" opacity="0.08"/>
+  <polygon points="350,100 380,110 370,140" fill="#DC2626" opacity="0.08"/>
+  <polygon points="100,350 120,360 110,380" fill="#0D9488" opacity="0.08"/>
+  
+  <!-- Camada final - Overlay sutil com movimento -->
+  <defs>
+    <pattern id="noisePattern" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="#FFFFFF" opacity="0.01"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="url(#noisePattern)"/>
+</svg>

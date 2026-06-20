@@ -1,0 +1,149 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg" width="800" height="450">
+  <!-- Fundo branco com sombra sutil -->
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3" flood-opacity="0.1"/>
+    </filter>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#EF4444;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DC2626;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#14B8A6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0D9488;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1D4ED8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo branco -->
+  <rect width="800" height="450" fill="#FFFFFF"/>
+
+  <!-- Caixa de Medicamento (Dipirona) - Vermelho, frente esquerda -->
+  <g filter="url(#shadow)">
+    <!-- Caixa principal -->
+    <rect x="50" y="180" width="80" height="140" fill="url(#redGrad)" rx="3"/>
+    <!-- Topo da caixa -->
+    <rect x="50" y="170" width="80" height="15" fill="#DC2626" rx="2"/>
+    <!-- Rótulo -->
+    <rect x="55" y="195" width="70" height="60" fill="#FFFFFF" opacity="0.9" rx="2"/>
+    <!-- Texto no rótulo -->
+    <text x="90" y="215" font-size="10" font-weight="bold" fill="#DC2626" text-anchor="middle">Dipirona</text>
+    <text x="90" y="230" font-size="7" fill="#64748B" text-anchor="middle">500mg</text>
+    <text x="90" y="242" font-size="6" fill="#94A3B8" text-anchor="middle">20 comp</text>
+    <!-- Sombra lateral -->
+    <rect x="130" y="180" width="8" height="140" fill="#9F1239" opacity="0.3" rx="3"/>
+  </g>
+
+  <!-- Frasco de Vitamina C - Teal, centro esquerdo -->
+  <g filter="url(#shadow)" transform="translate(160, 120)">
+    <!-- Corpo do frasco -->
+    <ellipse cx="30" cy="90" rx="25" ry="35" fill="url(#tealGrad)"/>
+    <!-- Pescoço -->
+    <rect x="22" y="50" width="16" height="40" fill="url(#tealGrad)"/>
+    <!-- Tampa -->
+    <ellipse cx="30" cy="45" rx="10" ry="6" fill="#0D7377"/>
+    <!-- Rótulo circular -->
+    <circle cx="30" cy="75" r="15" fill="#FFFFFF" opacity="0.95"/>
+    <!-- Texto no rótulo -->
+    <text x="30" y="72" font-size="9" font-weight="bold" fill="#0D9488" text-anchor="middle">VIT C</text>
+    <text x="30" y="82" font-size="6" fill="#64748B" text-anchor="middle">1000mg</text>
+    <!-- Destaque -->
+    <ellipse cx="20" cy="55" rx="4" ry="8" fill="#FFFFFF" opacity="0.4"/>
+  </g>
+
+  <!-- Tubo de Creme/Pomada - Slate, direita -->
+  <g filter="url(#shadow)" transform="translate(520, 150)">
+    <!-- Corpo do tubo -->
+    <rect x="0" y="20" width="35" height="90" fill="#64748B" rx="3"/>
+    <!-- Topo do tubo (rosca) -->
+    <rect x="5" y="10" width="25" height="12" fill="#475569" rx="1"/>
+    <line x1="5" y1="14" x2="30" y2="14" stroke="#334155" stroke-width="1"/>
+    <line x1="5" y1="16" x2="30" y2="16" stroke="#334155" stroke-width="1"/>
+    <line x1="5" y1="18" x2="30" y2="18" stroke="#334155" stroke-width="1"/>
+    <!-- Tampa -->
+    <ellipse cx="17.5" cy="8" rx="8" ry="4" fill="#334155"/>
+    <!-- Rótulo -->
+    <rect x="2" y="45" width="31" height="35" fill="#FFFFFF" opacity="0.9" rx="1"/>
+    <text x="17.5" y="60" font-size="8" font-weight="bold" fill="#64748B" text-anchor="middle">Creme</text>
+    <text x="17.5" y="70" font-size="6" fill="#94A3B8" text-anchor="middle">Dermatológico</text>
+    <!-- Sombra -->
+    <ellipse cx="35" cy="60" rx="3" ry="25" fill="#1E293B" opacity="0.2"/>
+  </g>
+
+  <!-- Blister de Omeprazol - Branco com destaque vermelho, centro -->
+  <g filter="url(#shadow)" transform="translate(280, 180)">
+    <!-- Cartela principal -->
+    <rect x="0" y="0" width="60" height="100" fill="#F1F5F9" rx="3" stroke="#DC2626" stroke-width="2"/>
+    <!-- Furos para comprimidos -->
+    <circle cx="12" cy="20" r="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+    <circle cx="12" cy="50" r="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+    <circle cx="12" cy="80" r="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+    <circle cx="30" cy="35" r="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+    <circle cx="30" cy="65" r="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+    <circle cx="48" cy="20" r="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+    <circle cx="48" cy="50" r="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+    <!-- Texto -->
+    <text x="30" y="112" font-size="8" font-weight="bold" fill="#DC2626" text-anchor="middle">Omeprazol 20mg</text>
+  </g>
+
+  <!-- Frasco com Xarope - Azul, direita central -->
+  <g filter="url(#shadow)" transform="translate(640, 80)">
+    <!-- Corpo do frasco -->
+    <path d="M 20 80 Q 10 70 10 50 L 10 20 Q 10 10 20 10 L 40 10 Q 50 10 50 20 L 50 50 Q 50 70 40 80 Z" fill="url(#blueGrad)"/>
+    <!-- Pescoço e tampa -->
+    <rect x="25" y="0" width="10" height="15" fill="#1D4ED8"/>
+    <ellipse cx="30" cy="0" rx="6" ry="2" fill="#0C3A7D"/>
+    <!-- Líquido dentro -->
+    <path d="M 12 50 Q 12 65 20 70 L 40 70 Q 48 65 48 50 L 12 50" fill="#DBEAFE" opacity="0.7"/>
+    <!-- Rótulo -->
+    <rect x="15" y="35" width="30" height="25" fill="#FFFFFF" opacity="0.95" rx="2"/>
+    <text x="30" y="48" font-size="8" font-weight="bold" fill="#1D4ED8" text-anchor="middle">Xarope</text>
+    <text x="30" y="57" font-size="6" fill="#64748B" text-anchor="middle">250ml</text>
+  </g>
+
+  <!-- Cápsula Grande - Combinação Teal/Vermelho, esquerda -->
+  <g filter="url(#shadow)" transform="translate(420, 240)">
+    <!-- Metade vermelha -->
+    <ellipse cx="25" cy="35" rx="18" ry="25" fill="url(#redGrad)"/>
+    <!-- Metade teal -->
+    <ellipse cx="25" cy="35" rx="18" ry="25" fill="url(#tealGrad)" clip-path="url(#clipRight)"/>
+    <defs>
+      <clipPath id="clipRight">
+        <rect x="25" y="10" width="50" height="50"/>
+      </clipPath>
+    </defs>
+    <!-- Linha central -->
+    <line x1="25" y1="10" x2="25" y2="60" stroke="#FFFFFF" stroke-width="1" opacity="0.5"/>
+    <!-- Destaque -->
+    <ellipse cx="18" cy="25" rx="6" ry="10" fill="#FFFFFF" opacity="0.3"/>
+  </g>
+
+  <!-- Medicamentos soltos (comprimidos/cápsulas menores) - decorativo -->
+  <!-- Comprimido 1 -->
+  <g filter="url(#shadow)" transform="translate(100, 80)">
+    <ellipse cx="8" cy="8" rx="6" ry="3" fill="#DC2626" opacity="0.8"/>
+    <ellipse cx="8" cy="8" rx="5" ry="2.5" fill="url(#redGrad)" opacity="0.9"/>
+  </g>
+
+  <!-- Comprimido 2 -->
+  <g filter="url(#shadow)" transform="translate(750, 200)">
+    <circle cx="8" cy="8" r="5" fill="#0D9488" opacity="0.8"/>
+  </g>
+
+  <!-- Comprimido 3 -->
+  <g filter="url(#shadow)" transform="translate(200, 320)">
+    <rect x="0" y="2" width="12" height="8" fill="#64748B" opacity="0.7" rx="2"/>
+  </g>
+
+  <!-- Elementos decorativos - Cruz farmacêutica pequena -->
+  <g transform="translate(380, 60)" opacity="0.15">
+    <rect x="0" y="6" width="20" height="8" fill="#DC2626"/>
+    <rect x="6" y="0" width="8" height="20" fill="#DC2626"/>
+  </g>
+
+  <!-- Padrão de linha sutil no fundo -->
+  <line x1="0" y1="445" x2="800" y2="445" stroke="#E2E8F0" stroke-width="1"/>
+</svg>

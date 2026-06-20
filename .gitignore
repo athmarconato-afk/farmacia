@@ -1,0 +1,9 @@
+node_modules/
+.next/
+dist/
+*.local
+.env
+
+/src/generated/prisma
+
+projeto_completo.txt
