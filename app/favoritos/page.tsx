@@ -27,10 +27,10 @@ export default function FavoritosPage() {
   const handleAddToCart = (product: any) => {
     addToCart({
       id: Number(product.id),
-      name: product.nome, // Convertendo de 'nome' do Contexto para 'name' do Carrinho
+      name: product.nome, 
       price: product.preco,
       quantity: 1,
-      imagemUrl: product.imagemUrl
+      imageUrl: product.imagemUrl
     });
   };
 

@@ -27,7 +27,7 @@ export default function ProductCard({ produto }: ProdutoProps) {
   const { toggleFavorite, isFavorite } = useFavorites();
 
   const produtoId = produto.id;
-  const favorito = isFavorite(produtoId);
+  const favorito = isFavorite(Number(produtoId));
   const noCarrinho = cartItems.some(item => String(item.id) === String(produtoId));
 
   // 👇 FUNÇÃO AUXILIAR: Garante que a imagem tenha um caminho válido para o Next.js não quebrar
@@ -52,14 +52,12 @@ export default function ProductCard({ produto }: ProdutoProps) {
     if (!noCarrinho) {
       // 👇 AGORA SIM: Enviando a imagem tratada para dentro do carrinho!
       addToCart({
-        id: produtoId,
-        name: produto.nome,
-        price: produto.preco,
-        quantity: 1,
-        imagemUrl: srcImagemFinal,
-        imageUrl: srcImagemFinal,
-        image: srcImagemFinal
-      });
+      id: Number(produtoId),
+      name: produto.nome,
+      price: produto.preco,
+      quantity: 1,
+      imageUrl: srcImagemFinal
+    });
     }
   };
 
@@ -67,7 +65,7 @@ export default function ProductCard({ produto }: ProdutoProps) {
     e.preventDefault();
     e.stopPropagation();
     toggleFavorite({
-      id: produtoId,
+      id: Number(produtoId),
       nome: produto.nome,
       preco: produto.preco,
       imagemUrl: srcImagemFinal
